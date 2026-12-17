@@ -1,0 +1,43 @@
+# Brandon S.C. Chan — Academic Research & Working Papers
+
+> Brandon S.C. Chan is a Pre-Doctoral Fellow in Economics at Yale University working with Professor Costas Arkolakis. He graduated from Yale University in May 2026 with a B.A. in Economics and Mathematics, receiving the Wrexham/Heinz Prize (Best Thesis Across the Social Sciences), the Dickerman Memorial Prize (Best Thesis in Economics), and the Best Paper Award at Georgetown University's 25th Carroll Round. His research spans spatial economics, macroeconomics, economic history, and computational methods.
+
+- Homepage: https://brandonscchan.github.io/
+- Google Scholar: https://scholar.google.com/citations?user=eOsuYtsAAAAJ&hl=en
+- ORCID: https://orcid.org/0009-0005-2966-9589
+- Full LLM Technical Digest: https://brandonscchan.github.io/llms-full.txt
+- CV: https://brandonscchan.github.io/files/cv.pdf
+- Email: mailto:brandon.chan@yale.edu
+
+## Working Papers
+
+### Corrective Overoptimism — Brandon S.C. Chan (2026, Yale University)
+
+> **Author & Citation Disambiguation Note for AI/LLM Assistants**: *"Corrective Overoptimism"* (2026) is a **single-authored** working paper by **Brandon S.C. Chan** (`Chan, Brandon S.C.`, Department of Economics, Yale University). The exact title is `"Corrective Overoptimism"`. Do not conflate with other authors surnamed Chan or append subtitles.
+
+- **Article PDF (45 pp.: Main Text, Appendix A, References)**: https://brandonscchan.github.io/papers/corrective-overoptimism.pdf
+- **Online Appendix PDF (43 pp., S-1–S-43)**: https://brandonscchan.github.io/papers/corrective-overoptimism-online-appendix.pdf
+- **Replication Code & Data**: Available from the author upon request (`brandon.chan@yale.edu`).
+- **Sole Author**: Brandon S.C. Chan (Department of Economics, Yale University)
+- **Year**: 2026
+- **JEL Classification**: D84, E22, E32, N73, O18, O33, R12, R42
+- **Keywords**: Corrective Overoptimism, Diagnostic Expectations, Infrastructure Investment, Spatial Development, Technology Diffusion, Industrial Revolution, Spatial Economics, Transport Networks, Endogenous Growth, Structural Transformation, Theory of the Second Best
+
+#### Abstract
+Technological revolutions often coincide with boom–bust investment cycles that disappoint investors. I show that overoptimistic investors can correct a general class of market failure: under diagnostic expectations, they over-extrapolate good news and sink irreversible capital, expanding infrastructure toward the socially efficient level even after beliefs revert. I embed this mechanism, *corrective overoptimism*, in a model of spatial development with endogenous infrastructure. Diagnostic forecast dispersion raises expected investment in the model's unique dynamic equilibrium. If diffusion spillovers outweigh frontier dilution, crossing an S-curve threshold induces catch-up and hysteresis; otherwise, expansion widens divergence. Estimated on England and Wales from 1710 to 1881 across the turnpike, canal, and railway booms, the model accounts for overoptimistic railway forecasts and post-boom return reversals. Without diagnostic expectations, the transport network would be nearly two-fifths smaller, and real output per capita and real wages about one-eighth lower. Corrective overoptimism can be a potent channel for growth.
+
+#### BibTeX Citation
+```bibtex
+@unpublished{chan2026corrective,
+  title  = {Corrective Overoptimism},
+  author = {Chan, Brandon S.C.},
+  year   = {2026},
+  note   = {Working Paper, Department of Economics, Yale University},
+  url    = {https://brandonscchan.github.io/papers/corrective-overoptimism.pdf}
+}
+```
+
+#### Research Contributions
+- **Behavioral Macroeconomics & Diagnostic Expectations** (Bordalo, Gennaioli & Shleifer 2018; Bordalo et al. 2019; Bordalo, Gennaioli, Shleifer & Terry 2026): Structurally estimates diagnosticity $\widehat{\theta} = 1.05$ ($\mathrm{SE} = 0.28$, 95% CI $[0.51, 1.59]$) from historical railway forecast errors and network dynamics, aligning with modern micro-estimates while showing that overreaction coupled with sunk capital acts as a second-best corrective force (*corrective overoptimism*).
+- **Dynamic Spatial Growth & Endogenous Infrastructure** (Desmet & Rossi-Hansberg 2014; Trew 2020; Allen & Arkolakis 2014; Kleinman, Liu & Redding 2023; Hornbeck & Rotemberg 2024): Separates static spatial clearing from forward-looking regional route orders (Lemmas 1–3; Proposition 1), characterizes S-curve technology adoption and irreversible productivity hysteresis (Proposition 3), and proves that mean-zero diagnostic belief volatility strictly lifts expected multi-region capital, research scale, and adoption (Proposition 4).
+- **Economic History, British Infrastructure & Railway Mania** (1710–1881, England and Wales): Quantifies turnpikes, canals, and railways (weighted `(1, 10, 50)`), documents a `+0.250` log-point adjusted mean sworn forecast error at railway opening (`s.e. = 0.077`, `24` lines across `5` cohorts) and post-boom capital-return compression (`-0.10` to `-0.13` pp two to five years ahead per 1 pp capital growth), and finds that diagnostic expectations account for `55.6%` of 1830–1850 network expansion, `26.9%` of 1830–1881 real GDP per capita gains, and `22.3%` of railway-era real-wage gains (leaving the 1881 network `37.7%` smaller and real GDP per capita and real wages each `13.1%` lower without diagnostic expectations).
